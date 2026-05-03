@@ -6,7 +6,7 @@ params:
 ---
 
 {{% blocks/cover
-  title="Welcome to Goldydocs: A Docsy Example and Starter Project!"
+  title="Welcome to RR's Great Website!"
   height="full td-below-navbar"
   image_anchor="top"
 %}}
